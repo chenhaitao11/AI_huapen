@@ -1,0 +1,15 @@
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+ai_huapen\queue.o: E:\keil536\ARM\ARMCC\Bin\..\include\stdlib.h
+ai_huapen\queue.o: E:\keil536\ARM\ARMCC\Bin\..\include\string.h
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+ai_huapen\queue.o: E:\keil536\ARM\ARMCC\Bin\..\include\stddef.h
+ai_huapen\queue.o: E:\keil536\ARM\ARMCC\Bin\..\include\stdint.h
+ai_huapen\queue.o: ../Core/Inc/FreeRTOSConfig.h
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+ai_huapen\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
