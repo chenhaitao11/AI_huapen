@@ -28,10 +28,15 @@ Project File Date:  03/25/2026
 *** Using Compiler 'V5.06 update 7 (build 960)', folder: 'E:\keil536\ARM\ARMCC\Bin'
 Build target 'AI_huapen'
 compiling freertos.c...
+../Core/Src/freertos.c(120): warning:  #223-D: function "hal_printf" declared implicitly
+      hal_printf("Hello world from FreeRTOS!\r\n");
+../Core/Src/freertos.c: 1 warning, 0 errors
 linking...
-Program Size: Code=11720 RO-data=360 RW-data=148 ZI-data=8132  
-FromELF: creating hex file...
-"AI_huapen\AI_huapen.axf" - 0 Error(s), 0 Warning(s).
+AI_huapen\AI_huapen.axf: Error: L6218E: Undefined symbol hal_printf (referred from freertos.o).
+Not enough information to list image symbols.
+Not enough information to list load addresses in the image map.
+Finished: 2 information, 0 warning and 1 error messages.
+"AI_huapen\AI_huapen.axf" - 1 Error(s), 1 Warning(s).
 
 <h2>Software Packages used:</h2>
 
@@ -55,7 +60,8 @@ Package Vendor: Keil
 
    * Component: ARM::CMSIS:CORE@5.5.0
       Include file:  CMSIS/Core/Include/tz_context.h
-Build Time Elapsed:  00:00:03
+Target not created.
+Build Time Elapsed:  00:00:01
 </pre>
 </body>
 </html>
